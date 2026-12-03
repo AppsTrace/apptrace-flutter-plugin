@@ -4,7 +4,7 @@
 <dict>
 	<key>com.apple.developer.associated-domains</key>
 	<array>
-		<string>applinks:applink-se3wx47bse.apptrace.cn</string>
+		<string>applinks:applink-your-apptrace-app-key.apptrace.cn</string>
 	</array>
 </dict>
 </plist>

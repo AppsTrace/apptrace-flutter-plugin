@@ -1,4 +1,4 @@
-#import "ApptraceFlutterPlugin.h"
+#import "include/apptrace_flutter_plugin/ApptraceFlutterPlugin.h"
 #import <ApptraceSDK/ApptraceSDK.h>
 
 static NSString * const kMethodGetInstall = @"getInstall";

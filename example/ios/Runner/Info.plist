@@ -48,6 +48,6 @@
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
 	<key>cn.apptrace.appKey</key>
-	<string>se3wx47bse</string>
+	<string>YOUR_APPTRACE_APP_KEY</string>
 </dict>
 </plist>
