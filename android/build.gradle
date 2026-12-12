@@ -44,6 +44,6 @@ repositories {
 
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.aar'])
-    implementation group: 'cn.apptrace.sdk', name: 'apptrace-android-sdk', version: '1.2.1'
+    implementation group: 'cn.apptrace.sdk', name: 'apptrace-android-sdk', version: '[1.2.2,1.3.0)'
     // implementation 'cn.apptrace:apptrace-android-sdk:+'
 }

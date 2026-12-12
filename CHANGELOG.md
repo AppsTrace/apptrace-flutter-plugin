@@ -1,3 +1,7 @@
+## 2.0.1
+
+- Android Maven 和 iOS SPM 依赖允许从 1.2.2 起的 1.2.x 补丁版本。CocoaPods 路径继续内置附带隐私清单的 iOS SDK 1.2.2。
+
 ## 2.0.0
 
 - 更新 Android 和 iOS SDK 到 1.2.1。

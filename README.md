@@ -10,13 +10,15 @@ Apptrace 是一个移动应用推广追踪平台，支持免填写邀请码、�
 
     flutter pub add apptrace_flutter_plugin
 
-| 项目 | 2.0.0 要求 |
+| 项目 | 2.0.1 要求 |
 | --- | --- |
 | Flutter / Dart | Flutter 3.41+、Dart 3.11+ |
-| Android | API 23+，依赖 Apptrace Android SDK 1.2.1 |
-| iOS | iOS 13+，内置依赖为 Apptrace iOS SDK 1.2.1 |
+| Android | API 23+，Maven 依赖允许 Apptrace SDK 1.2.2 及后续 1.2.x 补丁版本 |
+| iOS | iOS 13+，SPM 允许 Apptrace SDK 1.2.2 及后续 1.2.x 补丁版本 |
 
-iOS 优先使用 Swift Package Manager。Flutter 3.44 起默认启用 Swift Package Manager，现有 CocoaPods 项目可继续通过插件自带的 Podspec 集成。两种方式均使用随插件分发的同一份 XCFramework。
+Flutter 3.44 起默认使用 Swift Package Manager。启用 SPM 时，从 Apptrace 的 GitHub Swift Package 解析 iOS SDK。仍使用 CocoaPods 的项目通过插件自带的 Podspec 和内置的 Apptrace iOS SDK 1.2.2 集成。
+
+使用 Maven 或 SPM 的项目可在需要时重新解析依赖并重新构建应用，升级到兼容补丁版本。发布构建建议锁定解析结果。
 
 从旧版升级时，移除应用中单独声明的旧版 ApptraceSDK 依赖，再重新解析插件依赖。
 
